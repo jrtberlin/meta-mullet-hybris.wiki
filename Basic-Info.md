@@ -44,3 +44,35 @@ tmpfs                    220720      0    220720   0% /mnt
 /dev/block/mmcblk0p1      65488  22128     43360  34% /firmware
 /data/media             1966912 435460   1515068  23% /storage/emulated
 ```
+```
+(bootloader) all:
+(bootloader) version : 0.5
+(bootloader) battery-soc-ok : yes
+(bootloader) battery-voltage : 4274586
+(bootloader) variant : MTP eMMC
+(bootloader) secure : no
+(bootloader) version-baseband : N/A
+(bootloader) version-bootloader : MULLET_032
+(bootloader) display-panel : boe6d00_454p_cmd
+(bootloader) charger-screen-enabled : 1
+(bootloader) max-download-size :        0xfa00000
+(bootloader) partition-type:cache : ext4
+(bootloader) partition-size:cache :      0x4000000
+(bootloader) partition-type:userdata : ext4
+(bootloader) partition-size:userdata :   0x7befbe00
+(bootloader) partition-type:system : ext4
+(bootloader) partition-size:system :     0x4cccd000
+(bootloader) serialno : a93cb3d
+(bootloader) kernel : lk
+(bootloader) slot-retry-count : N/A
+(bootloader) slot-unbootable : N/A
+(bootloader) slot-successful : N/A
+(bootloader) slot-count : N/A
+(bootloader) current-slot : N/A
+(bootloader) has-slot : N/A
+(bootloader) off-mode-charge : N/A
+(bootloader) unlock : N/A
+(bootloader) product : mullet
+all: end
+Finished. Total time: 0.029s
+```
