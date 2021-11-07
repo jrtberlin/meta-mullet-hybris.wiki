@@ -1,0 +1,46 @@
+| Type | Description |
+| --- | --- |
+| Product Name | Misfit Vapor |
+| Codename | mullet |
+| Android Version | 8.0 |
+
+```
+mullet:/ $ mount
+rootfs on / type rootfs (ro,seclabel,size=205256k,nr_inodes=51314)
+tmpfs on /dev type tmpfs (rw,seclabel,nosuid,relatime,size=220720k,nr_inodes=55180,mode=755)
+devpts on /dev/pts type devpts (rw,seclabel,relatime,mode=600)
+proc on /proc type proc (rw,relatime,gid=3009,hidepid=2)
+sysfs on /sys type sysfs (rw,seclabel,relatime)
+selinuxfs on /sys/fs/selinux type selinuxfs (rw,relatime)
+debugfs on /sys/kernel/debug type debugfs (rw,seclabel,relatime)
+none on /acct type cgroup (rw,relatime,cpuacct)
+tmpfs on /mnt type tmpfs (rw,seclabel,relatime,size=220720k,nr_inodes=55180,mode=755,gid=1000)
+none on /config type configfs (rw,relatime)
+none on /dev/cpuctl type cgroup (rw,relatime,cpu)
+adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
+/dev/block/mmcblk0p21 on /system type ext4 (ro,seclabel,relatime,discard,data=ordered)
+/dev/block/mmcblk0p23 on /cache type ext4 (rw,seclabel,nosuid,nodev,noatime,data=ordered)
+/dev/block/mmcblk0p33 on /data type ext4 (rw,seclabel,nosuid,nodev,noatime,discard,noauto_da_alloc,data=ordered)
+/dev/block/mmcblk0p22 on /persist type ext4 (rw,seclabel,nosuid,nodev,noatime,data=ordered)
+/dev/block/mmcblk0p1 on /firmware type vfat (ro,context=u:object_r:firmware_file:s0,relatime,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro)
+/dev/block/mmcblk0p33 on /oem type ext4 (rw,seclabel,nosuid,nodev,noatime,discard,noauto_da_alloc,data=ordered)
+tmpfs on /storage type tmpfs (rw,seclabel,relatime,size=220720k,nr_inodes=55180,mode=755,gid=1000)
+/data/media on /mnt/runtime/default/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid)
+/data/media on /storage/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid)
+/data/media on /mnt/runtime/read/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=23,derive_gid)
+/data/media on /mnt/runtime/write/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=7,derive_gid)
+```
+
+```
+1|mullet:/ $ df
+Filesystem            1K-blocks   Used Available Use% Mounted on
+rootfs                   205256   3584    201672   2% /
+tmpfs                    220720    512    220208   1% /dev
+tmpfs                    220720      0    220720   0% /mnt
+/dev/block/mmcblk0p21   1186368 875884    281716  76% /system
+/dev/block/mmcblk0p23     60400    804     58288   2% /cache
+/dev/block/mmcblk0p33   1966912 435460   1515068  23% /data
+/dev/block/mmcblk0p22     16048    220     15420   2% /persist
+/dev/block/mmcblk0p1      65488  22128     43360  34% /firmware
+/data/media             1966912 435460   1515068  23% /storage/emulated
+```
