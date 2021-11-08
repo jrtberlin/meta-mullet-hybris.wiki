@@ -4,6 +4,11 @@
 | Codename | mullet |
 | Android Version | 8.0 |
 
+
+cmd_line=`sched_enable_hmp=0 androidboot.hardware=mullet console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 msm_rtb.filter=0x237 ehci-hcd.park=3 earlyprintk buildvariant=user androidboot.bootdevice=7824900.sdhci androidboot.baseband=apq mdss_mdp3.panel=1:dsi:0:qcom,mdss_dsi_boe6d00_454p_cmd:1:none androidboot.vib_enable`
+
+
+
 ```
 mullet:/ $ mount
 rootfs on / type rootfs (ro,seclabel,size=205256k,nr_inodes=51314)
