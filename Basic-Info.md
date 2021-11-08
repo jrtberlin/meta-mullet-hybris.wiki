@@ -1,8 +1,15 @@
 | Type | Description |
 | --- | --- |
 | Product Name | Misfit Vapor |
+| Model Name | MIS700X |
+| ODM/OEM | Compal |
 | Codename | mullet |
 | Android Version | 8.0 |
+| SoC | msm8909w |
+| defconfig | msm8909w-perf_defconfig |
+| RAM | 512 MB |
+| Storage | 4GB |
+| Resolution | 450x450 |
 
 
 cmd_line=`sched_enable_hmp=0 androidboot.hardware=mullet console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 msm_rtb.filter=0x237 ehci-hcd.park=3 earlyprintk buildvariant=user androidboot.bootdevice=7824900.sdhci androidboot.baseband=apq mdss_mdp3.panel=1:dsi:0:qcom,mdss_dsi_boe6d00_454p_cmd:1:none androidboot.vib_enable`
